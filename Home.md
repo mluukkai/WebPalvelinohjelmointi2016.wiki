@@ -30,7 +30,7 @@ Yksi kurssin tärkeimmistä oppimistavoitteista on itsenäiseen tiedonhakuun kan
 
 Kurssin kokonaispistemäärä on 45 pistettä, laskuharjoitusten maksimi on 30 pistettä ja kokeen 15 pistettä. Kurssin läpäisy edellyttää vähintään 50% sekä kokonaispisteistä että koepisteistä. Laskuharjoitusten maksimipistemäärän saamiseen vaaditaan noin 90% tehtävien tekemistä. Puolet laskaripisteistä saa tekemällä noin 50% tehtävistä.
 
-Kurssikoe ti 3.3. klo 9.00 A111
+Kurssikoe ti 8.3. klo 9.00 A111
 
 ## Opetus
 
@@ -40,27 +40,21 @@ Luento maanantaisin klo 16-18 salissa CK112.
 
 Pajaohjaus pidetään luokassa B221
 
-* Keskiviikkoisin klo 13-15 (Kalle Ilves)
-* Torstaisin 13-15 (Leo Leppänen)
+* ajat ilmoitetaan myöhemmin
 
 ## Materiaali ja laskarit
 
-* [viikko 1](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko1.md) tehtävien deadline su 18.1. klo 23.59
-* [viikko 2](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko2.md) tehtävien deadline su 25.1. klo 23.59
-* [viikko 3](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko3.md) tehtävien deadline su 1.2. klo 23.59
-* [viikko 4](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko4.md) tehtävien deadline su 8.2. klo 23.59
-* [viikko 5](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko5.md) tehtävien deadline su 15.2. klo 23.59
-* [viikko 6](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko6.md) tehtävien deadline su 22.2. klo 23.59
-* [viikko 7](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/viikko7.md) tehtävien deadline ma 2.3. klo 23.59
+* [viikko 1]() tehtävien deadline su 24.1. klo 23.59
+
 ## Linkkejä
 
-[Railsin asentaminen](https://github.com/mluukkai/WebPalvelinohjelmointi2015/wiki/railsin-asennus)
+[Railsin asentaminen](https://github.com/mluukkai/WebPalvelinohjelmointi2016/wiki/railsin-asennus)
 
-[git- ja githubohjeita](https://github.com/mluukkai/WebPalvelinohjelmointi2015/wiki/Versionhallinta)
+[git- ja githubohjeita](https://github.com/mluukkai/WebPalvelinohjelmointi2016/wiki/Versionhallinta)
 
-[Ruby-ohjeita](https://github.com/mluukkai/WebPalvelinohjelmointi2015/blob/master/web/rubyn_perusteita.md)
+[Ruby-ohjeita](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/rubyn_perusteita.md)
 
-[tehtäväkirjanpito](http://wadrorstats2015.herokuapp.com)
+[tehtäväkirjanpito](http://wadrorstats2016.herokuapp.com)
 
 [Kurssin Tietokone työvälineenä HTML:ää koskeva osuus](https://docs.google.com/document/pub?id=1kjfJx2KH6YOB7NC9oHHIBFMRQs8WoDFbhu-xYKQsjFs)
 
