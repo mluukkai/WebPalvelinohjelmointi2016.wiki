@@ -6,7 +6,7 @@
 
 Kurssilla tutustutaan nykyaikaisten, skaalautuvien ja virheenkestävien web-sovellusten toteuttamiseen, testaamiseen ja julkaisemiseen.
 
-Kurssilla keskitytään palvelinpuolen toiminnallisuuden toteuttamiseen, kurssilla tuotettavat käyttöliittymät tulevat olemaan alkeellisia. Kurssi ei ole johdatuskurssi selainohjelmointiin ja käyttöliittymäsuunnitteluun, HTML:n, CSS:n ja Javasacriptin rooli kurssilla on hyvin vähäinen. Selainohjelmoinnista kiinnostuneiden kannattanee tutustua syksyllä 2012 järjestetyn kurssin [web-selainohjelmointi](http://www.cs.helsinki.fi/courses/582354/2015/s/k/1) materialiin.
+Kurssilla keskitytään palvelinpuolen toiminnallisuuden toteuttamiseen, kurssilla tuotettavat käyttöliittymät tulevat olemaan alkeellisia. Kurssi ei ole johdatuskurssi selainohjelmointiin ja käyttöliittymäsuunnitteluun, HTML:n, CSS:n ja Javasacriptin rooli kurssilla on hyvin vähäinen. Selainohjelmoinnista kiinnostuneiden kannattanee tutustua syksyllä 2015 järjestetyn kurssin [web-selainohjelmointi](http://www.cs.helsinki.fi/courses/582354/2015/s/k/1) materialiin.
 
 Kurssin laajuus on 5 opintopistettä. Kurssiin liittyy periodilla 4 järjestettävä vapaaehtoinen 1-2 opintopisteen laajuinen harjoitustyö.
 
