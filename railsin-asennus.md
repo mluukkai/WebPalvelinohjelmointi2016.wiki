@@ -83,6 +83,7 @@ Asennetaan sitten Rails antamalla komentoriviltä seuraavat komennot (vastaa mah
     echo 'gem: --no-ri --no-rdoc' >> ~/.gemrc
     gem install rdoc
     gem install bundler
+    gem install rspec
     gem install rake 
     rbenv rehash
     gem install rails
