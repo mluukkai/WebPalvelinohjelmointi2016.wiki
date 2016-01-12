@@ -69,10 +69,10 @@ Käynnistä tässä vaiheessa terminaali uudelleen tai aja <code>source .bashrc<
 
 Tämän jälkeen asennetaan ja määrittellään käytettävä Ruby:n versio komennoilla
 
-    rbenv install 2.2.0
-    rbenv global 2.2.0
+    rbenv install 2.3.0
+    rbenv global 2.3.0
 
-Komento asentaa Rubyn version 2.2.0, joka on Ruby uusin versio. Voit tarkistaa asennettavissa olevat versiot komennolla <code>rbenv install --list</code>
+Komento asentaa Rubyn version 2.3.0, joka on Ruby uusin versio. Voit tarkistaa asennettavissa olevat versiot komennolla <code>rbenv install --list</code>
 
 Varmista että komennon <code>which ruby</code> tulos on suunilleen seuraava:
 
