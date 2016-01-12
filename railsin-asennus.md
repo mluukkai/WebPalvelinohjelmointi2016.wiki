@@ -34,7 +34,7 @@ sudo apt-get install libffi-dev
 
 Seuraa sivun [https://github.com/rbenv/rbenv#installation](https://github.com/rbenv/rbenv#installation) kohtaa Installation, Basic GitHub Checkout.
 * HUOM: kohdissa 2 ja 3 joudut (ainakin) laitoksen koneissa muuttamaan tiedostoa <code>.bashrc</code>
-* HUOM: muista asentaa myös ruby-build (yllä linkatun ohjeen 5. kohta eli https://github.com/sstephenson/ruby-build#readme) ohjeen "Installing as an rbenv plugin" mukaan
+* HUOM: muista asentaa myös ruby-build (yllä linkatun ohjeen 5. kohta eli https://github.com/rbenv/ruby-build#readme) ohjeen "Installing as an rbenv plugin" mukaan
 
 Voit myös haluessasi suorittaa rbenvin, ruby 2.2.0 ja railsin asennuksen copy-pasteamalla allaolevan koodin terminaaliin:
 ```shell
