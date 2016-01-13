@@ -42,7 +42,10 @@ Luento maanantaisin klo 16-18 salissa CK112.
 
 Pajaohjaus pidetään luokassa B221
 
-* ajat ilmoitetaan myöhemmin
+Ajat:
+* Keskiviikko 12-14 (Chang / Coolness)
+* Torstai 12-14 (Luke / mluukkai)
+* Perjantai 12-14 (Chang / Coolness)
 
 ## Materiaali ja laskarit
 
