@@ -1,5 +1,6 @@
 ## Ajankohtaista
 
+* [Rubyn harjoitteluun tarkoitetun "kurssin" ensimmäinen osa](https://github.com/HY-TKTL/ruby-materiaali/blob/master/Perusteet.md)
 * kurssin irc-kanava #wadror
 
 ## Yleistä
