@@ -1,6 +1,6 @@
 ## Ajankohtaista
 
-* [Rubyn harjoitteluun tarkoitetun materiaalin/"kurssin" ensimmäinen osa](https://github.com/HY-TKTL/ruby-materiaali/blob/master/Perusteet.md)
+* [Rubyn harjoitteluun tarkoitetun materiaalin/kurssin ensimmäinen osa](https://github.com/HY-TKTL/ruby-materiaali/blob/master/Perusteet.md)
   * ennen kurssin alkua voit halutessasi harjoitella Rubyn alkeita linkin takana olevan Ruby-materiaalin avulla. Huomaa, että kurssi on vasta betatestausvaiheessa 
 * kurssin irc-kanava #wadror
 
