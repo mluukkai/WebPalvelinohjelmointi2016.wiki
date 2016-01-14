@@ -119,7 +119,7 @@ Varmista virtuaalikoneensi asetuksista (settings/network), että verkkoadapteri 
 
 Käynnistä virtuaalikone. Käyttäjätunnus on `wadror` ja salasana  `wadror`. Kirjauduttuasi selvitä koneen _ip-osoite_ komennolla <code>ifconfig</code>. Tulostus näyttää seuraavalta:
 
-![](https://raw.githubusercontent.com/mluukkai/WebPalvelinohjelmointi2016/master/img/kuva2.png)
+![](https://raw.githubusercontent.com/mluukkai/WebPalvelinohjelmointi2016/master/img/kuva2a.png)
 
 Esimerkin tapauksessa ip-osoite on `192.168.10.112`
 
