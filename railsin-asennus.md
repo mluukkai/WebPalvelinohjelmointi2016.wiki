@@ -105,8 +105,6 @@ ja ajaa:
 
 ## VirtualBox
 
-**OHJE KESKEN**
-
 Virtual Box https://www.virtualbox.org/ on mm. Windowsilla toimiva ilmainen [virtualisointiympäristö](https://www.virtualbox.org/wiki/Virtualization), joka mahdollistaa esim. Linuxin suorittamisen Windows-koneen sovelluksena. 
 
 ### alkutoimet
@@ -115,12 +113,13 @@ Jos haluat virtuaalikoneen käyttöösi, asenna ensin [VirtualBox](https://www.v
 
 Hae koneellesi myös [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
 
-Varmista virtuaalikoneensi asetuksista (settings/network), että verkkoadapteri on tyyppiä  __bridged adapter__.
+Varmista virtuaalikoneensi asetuksista (settings/network), että verkkoadapteri on tyyppiä  __bridged adapter__:
+
+![](img/kuva1.png)
 
 Käynnistä virtuaalikone. Käyttäjätunnus on `wadror` ja salasana  `wadror`. Kirjauduttuasi selvitä koneen _ip-osoite_ komennolla <code>ifconfig</code>. Tulostus näyttää seuraavalta:
 
-<pre>
-</pre>
+![](img/kuva2.png)
 
 Esimerkin tapauksessa ip-osoite on `192.168.10.112`
 
@@ -128,7 +127,9 @@ Esimerkin tapauksessa ip-osoite on `192.168.10.112`
 
 Virtuaalikoneeseen kannattaa ottaa yhteys PuTTY:llä. Eli avaa ohjela, ja laita _server_:iksi virtuaalikoneen ip-osoite. Kaikki terminaalista annettavat komennot kannattaa antaa PuTTY:n kautta.
 
-Virtuaalikoneella olevia tiedostoja on ehkä parasta editoida windowsista käsin. Se taas onnistuu liittämällä virtuaalikoneen kotihakemisto Windowsiin. Avaa file explorer, klikkaa oikeaa hiiren nappia ja valitse _map network drive_ ja anna osoitteeksi `\\virtuaalikoneenip-osoite\wadror`. Käyttäjätunnuksen ja salasanan syöttämisen jälkeen virutaalikoneen kotihakemisto näkyy windowsissa omana levynään. 
+Virtuaalikoneella olevia tiedostoja on ehkä parasta editoida windowsista käsin. Se taas onnistuu liittämällä virtuaalikoneen kotihakemisto Windowsiin. Avaa file explorer, klikkaa oikeaa hiiren nappia _computer:in_ kohdalla ja valitse _map network drive_ ja anna osoitteeksi `\\virtuaalikoneenip-osoite\wadror`. Käyttäjätunnuksen ja salasanan syöttämisen jälkeen virutaalikoneen kotihakemisto näkyy windowsissa omana levynään. 
+
+![](img/kuva3.png)
 
 Käynnistä virtuaalikoneella oleva Rails-sovellus aina komennolla `rails s -b 0.0.0.0`. Näin pystyt käyttämään sovellusta Windowsin selaimella. Kun avaat selaimen, pääset sovellukseen kirjoittamalla osoitteeksi <code>virtuaalikoneenip-osoite:3000/breweries</code>
 
