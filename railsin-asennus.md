@@ -115,11 +115,11 @@ Hae koneellesi myös [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/d
 
 Varmista virtuaalikoneensi asetuksista (settings/network), että verkkoadapteri on tyyppiä  __bridged adapter__:
 
-![](img/kuva1.png)
+![](https://github.com/mluukkai/WebPalvelinohjelmointi2016/tree/master/img/kuva1.png)
 
 Käynnistä virtuaalikone. Käyttäjätunnus on `wadror` ja salasana  `wadror`. Kirjauduttuasi selvitä koneen _ip-osoite_ komennolla <code>ifconfig</code>. Tulostus näyttää seuraavalta:
 
-![](img/kuva2.png)
+![](https://github.com/mluukkai/WebPalvelinohjelmointi2016/tree/master/img/kuva2.png)
 
 Esimerkin tapauksessa ip-osoite on `192.168.10.112`
 
@@ -129,7 +129,7 @@ Virtuaalikoneeseen kannattaa ottaa yhteys PuTTY:llä. Eli avaa ohjela, ja laita 
 
 Virtuaalikoneella olevia tiedostoja on ehkä parasta editoida windowsista käsin. Se taas onnistuu liittämällä virtuaalikoneen kotihakemisto Windowsiin. Avaa file explorer, klikkaa oikeaa hiiren nappia _computer:in_ kohdalla ja valitse _map network drive_ ja anna osoitteeksi `\\virtuaalikoneenip-osoite\wadror`. Käyttäjätunnuksen ja salasanan syöttämisen jälkeen virutaalikoneen kotihakemisto näkyy windowsissa omana levynään. 
 
-![](img/kuva3.png)
+![](https://github.com/mluukkai/WebPalvelinohjelmointi2016/tree/master/img/kuva3.png)
 
 Käynnistä virtuaalikoneella oleva Rails-sovellus aina komennolla `rails s -b 0.0.0.0`. Näin pystyt käyttämään sovellusta Windowsin selaimella. Kun avaat selaimen, pääset sovellukseen kirjoittamalla osoitteeksi <code>virtuaalikoneenip-osoite:3000/breweries</code>
 
