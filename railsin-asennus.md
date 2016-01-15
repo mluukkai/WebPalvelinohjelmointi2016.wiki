@@ -109,7 +109,7 @@ Virtual Box https://www.virtualbox.org/ on mm. Windowsilla toimiva ilmainen [vir
 
 ### alkutoimet
 
-Jos haluat virtuaalikoneen käyttöösi, asenna ensin [VirtualBox](https://www.virtualbox.org/wiki/Downloads), lataa [virtuaalikoneimagen](http://www.cs.helsinki.fi/u/mluukkai/wadror/wadror-linux.zip) sisältävä zip-paketti ja pura se.
+Jos haluat virtuaalikoneen käyttöösi, asenna ensin [VirtualBox](https://www.virtualbox.org/wiki/Downloads), lataa [virtuaalikoneimagen](http://www.cs.helsinki.fi/u/mluukkai/wadror/wadror-linux.zip) sisältävä zip-paketti ja pura se. Virtuaalikoneeseen on asennettu valmiiksi Ruby 2.3 ja Rails 4.2.4
 
 Hae koneellesi myös [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
 
