@@ -53,7 +53,15 @@ Lisää myös rivit
     export PATH="$HOME/.rbenv/bin:$PATH"  
     eval "$(rbenv init -)"
 
-.bashrc tiedostoon kotihakemistoosi. Voit mahdollisesti joutua luomaan sen. .-alkuiset tiedostot eivät oletuksena näy Finderissä. Sama ohje löytyy rbenvin asennusohjeesta: https://github.com/sstephenson/rbenv#homebrew-on-mac-os-x
+.bashrc tiedostoon kotihakemistoosi. Voit mahdollisesti joutua luomaan sen. .-alkuiset tiedostot eivät oletuksena näy Finderissä. 
+
+Tiedoston luominen tapahtuu terminaalista käsin esim. seuraavasti 
+
+    cd
+    nano .bashrc
+
+kopioi rivit tiedoston, tallenna tiedosto painamalla _control_ ja _o_, sulje se komennolla  _control_ ja _x_.
+
 
 Huomautus edelliseen: Jos et tiedä tarkalleen mitä .bashrc tekee tai mitä sen pitäisi tehdä ks: http://superuser.com/questions/244964/mac-os-x-bashrc-not-working .
 Katso erityisesti toinen ja kolmas postaus.
