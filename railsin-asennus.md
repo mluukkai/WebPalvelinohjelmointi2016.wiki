@@ -62,16 +62,7 @@ Tiedoston luominen tapahtuu terminaalista käsin esim. seuraavasti
 
 kopioi rivit tiedoston, tallenna tiedosto painamalla _control_ ja _o_, sulje se komennolla  _control_ ja _x_.
 
-
-Huomautus edelliseen: Jos et tiedä tarkalleen mitä .bashrc tekee tai mitä sen pitäisi tehdä ks: http://superuser.com/questions/244964/mac-os-x-bashrc-not-working .
-Katso erityisesti toinen ja kolmas postaus.
-Eli jos seuraavassa kohdassa valitset (vain) terminaalin uudelleenkäynnistyksen, niin asennus etenee suunnitellusti jos huolehdit että kotihakemistossa on tiedosto .bash_profile, joka sisältää ainakin yllä mainitut rivit
-export...
-ja eva... .
-Mutta jos valitsetkin seuraavassa kohdassa terminaalin uudelleenkäynnistyksen sijaan komennon <code>source .bashrc</code>, niin kotihakemistossasi tuleekin olla tiedosto .bashrc aiemmin mainittuine riveineen.
-**Suositeltavaa on kuitenkin** laittaa kotihakemistoon tiedosto .bash_profile jne. ja käynnistää terminaali uudestaan, **koska tällöin mm. rails:in komennot toimivat jatkossa mukisematta ja asiat menevät niin kuin ohjeissa.**
-
-Käynnistä tässä vaiheessa terminaali uudelleen tai aja <code>source .bashrc</code>  
+Käynnistä tässä vaiheessa terminaali uudelleen. 
 
 ## Rubyn ja Railsin asennus
 
