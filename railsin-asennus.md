@@ -1,6 +1,6 @@
 **:exclamation: Asennuksessa kestää erityisesti laitoksen koneilla pitkään :exclamation:**
 
-**:exclamation: HUOM sudoa ei tule käyttää Rbenv:iä tai muita rubyn versiomanagereja käyttäessä (poislukien kirjastojen asentaminen):exclamation:** 
+**:exclamation: HUOM sudoa ei tule käyttää rbenv:iä tai muita rubyn versiomanagereja käyttäessä (poislukien kirjastojen asentaminen):exclamation:** 
 Asennus tehdään käyttäjän omaan kotihakemistoon.
 
 
@@ -8,7 +8,7 @@ Varaa asennukseen kunnolla aikaa ja tee se mielusti joskus kun levypalvelinten k
  
 --
 
-Asennamme tässä Rubyn version 2.2.0 ja Railsin version 4.2.0 viimeaikoina suosioon noussella rbenv-versiomanagerilla https://github.com/sstephenson/rbenv 
+Asennamme tässä Rubyn version 2.3.0 ja Railsin version 4.2.0 viimeaikoina suosioon noussella rbenv-versiomanagerilla https://github.com/sstephenson/rbenv 
 
 Voit halutessasi käyttää myös RVM:ää https://rvm.io/rvm/install eli rbenvin hieman vanhempaa lähisukulaista.
 
