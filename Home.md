@@ -4,7 +4,7 @@
 * [Rubyn harjoitteluun tarkoitetun materiaalin/kurssin ensimmäinen osa](https://github.com/HY-TKTL/ruby-materiaali/blob/master/Perusteet.md)
   * ennen kurssin alkua voit halutessasi harjoitella Rubyn alkeita linkin takana olevan Ruby-materiaalin avulla. Huomaa, että kurssi on vasta betatestausvaiheessa 
 * kurssin irc-kanava #wadror
-  * **Huom**: kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä
+  * **Huom**: kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
 
 ## Yleistä
 
