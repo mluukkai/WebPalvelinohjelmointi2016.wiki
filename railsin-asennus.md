@@ -4,15 +4,15 @@
 Asennus tehdään käyttäjän omaan kotihakemistoon.
 
 
-Varaa asennukseen kunnolla aikaa ja tee se mielusti joskus kun levypalvelinten käyttö on muutoin vähäistä. Älä jätä asennusta ohjauksen alkuun jos haluat tehdä muutakin kuin pyöritellä peukaloita.
+Varaa asennukseen kunnolla aikaa ja tee se mieluusti joskus kun levypalvelinten käyttö on muutoin vähäistä. Älä jätä asennusta ohjauksen alkuun, jos haluat tehdä muutakin kuin pyöritellä peukaloita.
  
 --
 
-Asennamme tässä Rubyn version 2.3.0 ja Railsin version 4.2.0 viimeaikoina suosioon noussella rbenv-versiomanagerilla https://github.com/sstephenson/rbenv 
+Asennamme tässä Rubyn version 2.3.0 ja Railsin version 4.2.0 viimeaikoina suosioon nousseella rbenv-versiomanagerilla https://github.com/sstephenson/rbenv 
 
 Voit halutessasi käyttää myös RVM:ää https://rvm.io/rvm/install eli rbenvin hieman vanhempaa lähisukulaista.
 
-**Älä kuitenkaan missään tapauksessa asenna Rubyä/Railsia Linuxin pakettinhallintajärjestelmän kautta!**
+**Älä kuitenkaan missään tapauksessa asenna Rubyä/Railsia Linuxin paketinhallintajärjestelmän kautta!**
 
 **Huom:** seuraavassa on ohjeet ainoastaan Linuxille ja OSX:lle. 
 
@@ -66,14 +66,14 @@ Käynnistä tässä vaiheessa terminaali uudelleen.
 
 ## Rubyn ja Railsin asennus
 
-Tämän jälkeen asennetaan ja määrittellään käytettävä Ruby:n versio komennoilla
+Tämän jälkeen asennetaan ja määritellään käytettävä Ruby:n versio komennoilla
 
     rbenv install 2.3.0
     rbenv global 2.3.0
 
-Komento asentaa Rubyn version 2.3.0, joka on Ruby uusin versio. Voit tarkistaa asennettavissa olevat versiot komennolla <code>rbenv install --list</code>
+Komento asentaa Rubyn version 2.3.0, joka on Rubyn uusin versio. Voit tarkistaa asennettavissa olevat versiot komennolla <code>rbenv install --list</code>
 
-Varmista että komennon <code>which ruby</code> tulos on suunilleen seuraava:
+Varmista, että komennon <code>which ruby</code> tulos on suunnilleen seuraava:
 
     /Users/kayttajatunnus/.rbenv/shims/ruby
 
@@ -112,7 +112,7 @@ Jos haluat virtuaalikoneen käyttöösi, asenna ensin [VirtualBox](https://www.v
 
 Hae koneellesi myös [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
 
-Varmista virtuaalikoneensi asetuksista (settings/network), että verkkoadapteri on tyyppiä  __bridged adapter__:
+Varmista virtuaalikoneesi asetuksista (settings/network), että verkkoadapteri on tyyppiä  __bridged adapter__:
 
 ![](https://raw.githubusercontent.com/mluukkai/WebPalvelinohjelmointi2016/master/images/kuva1.png)
 
@@ -130,10 +130,10 @@ Virtuaalikoneella olevia tiedostoja on ehkä parasta editoida windowsista käsin
 
 ![](https://raw.githubusercontent.com/mluukkai/WebPalvelinohjelmointi2016/master/images/kuva3.png)
 
-Anna osoitteeksi `\\virtuaalikoneenip-osoite\wadror`. Käyttäjätunnuksen ja salasanan syöttämisen jälkeen virutaalikoneen kotihakemisto näkyy windowsissa omana levynään. 
+Anna osoitteeksi `\\virtuaalikoneenip-osoite\wadror`. Käyttäjätunnuksen ja salasanan syöttämisen jälkeen virtuaalikoneen kotihakemisto näkyy windowsissa omana levynään. 
 
 Käynnistä virtuaalikoneella oleva Rails-sovellus aina komennolla `rails s -b 0.0.0.0`. Näin pystyt käyttämään sovellusta Windowsin selaimella. Kun avaat selaimen, pääset sovellukseen kirjoittamalla osoitteeksi <code>virtuaalikoneenip-osoite:3000/breweries</code>
 
-### viruaalikoneen sammutus
+### virtuaalikoneen sammutus
 
 Kone sammuu komennolla <code>sudo shutdown -h now</code>
