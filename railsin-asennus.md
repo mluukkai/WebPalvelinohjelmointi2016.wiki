@@ -90,7 +90,7 @@ Asennetaan sitten Rails antamalla komentoriviltä seuraavat komennot (vastaa mah
     gem install rails
     rbenv rehash
 
-HUOM: Jos saat seuraavan virheen käynnistäessäsi palvelinta: 
+**Huom:** Jos saat seuraavan virheen käynnistäessäsi palvelinta: 
 <code> bin/rails:6: warning: already initialized constant APP_PATH
 /home/user/myProject/bin/rails:6: warning: previous 
                      definition of APP_PATH was here
