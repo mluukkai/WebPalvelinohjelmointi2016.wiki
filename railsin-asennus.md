@@ -8,9 +8,9 @@ Varaa asennukseen kunnolla aikaa ja tee se mieluusti joskus kun levypalvelinten 
  
 --
 
-Asennamme tässä Rubyn version 2.3.0 ja Railsin version 4.2.0 viimeaikoina suosioon nousseella rbenv-versiomanagerilla https://github.com/sstephenson/rbenv 
+Asennamme tässä Rubyn version 2.3.0 ja Railsin version 4.2.4 viimeaikoina suosioon nousseella [rbenv-versiomanagerilla] (https://github.com/sstephenson/rbenv)
 
-Voit halutessasi käyttää myös RVM:ää https://rvm.io/rvm/install eli rbenvin hieman vanhempaa lähisukulaista.
+Voit halutessasi käyttää myös [RVM:ää](https://rvm.io/rvm/install)  eli rbenvin hieman vanhempaa lähisukulaista.
 
 **Älä kuitenkaan missään tapauksessa asenna Rubyä/Railsia Linuxin paketinhallintajärjestelmän kautta!**
 
