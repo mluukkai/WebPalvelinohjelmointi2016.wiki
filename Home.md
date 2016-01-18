@@ -51,7 +51,7 @@ Ajat:
 
 ## Materiaali ja laskarit
 
-* [viikko 1]() tehtävien deadline su 24.1. klo 23.59
+* [viikko 1](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko1.md) tehtävien deadline su 24.1. klo 23.59
 
 ## Linkkejä
 
