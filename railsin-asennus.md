@@ -53,7 +53,7 @@ Lisää myös rivit
     export PATH="$HOME/.rbenv/bin:$PATH"  
     eval "$(rbenv init -)"
 
-Tiedostoon .bash_profile .bashrc kotihakemistoosi. Voit mahdollisesti joutua luomaan sen. .-alkuiset tiedostot eivät oletuksena näy Finderissä. 
+Tiedostoon `.bash_profile`  kotihakemistoosi. Voit mahdollisesti joutua luomaan sen. .-alkuiset tiedostot eivät oletuksena näy Finderissä. 
 
 Tiedoston luominen tapahtuu terminaalista käsin esim. seuraavasti 
 
@@ -63,6 +63,8 @@ Tiedoston luominen tapahtuu terminaalista käsin esim. seuraavasti
 kopioi rivit tiedoston, tallenna tiedosto painamalla _control_ ja _o_, sulje se komennolla  _control_ ja _x_.
 
 Käynnistä tässä vaiheessa terminaali uudelleen. 
+
+**Huom:** joissain vanhoissa OSX:issä saattaa olla tarve tehdä em. rivien lisäys kotihakemistossa olevaan tiedostoon `.bashrc`
 
 ## Rubyn ja Railsin asennus
 
