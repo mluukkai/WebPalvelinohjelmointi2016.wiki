@@ -1,6 +1,7 @@
 ## Ajankohtaista
 
 * materiaali [1](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko1.md)
+* ohjausta tehtävien tekoon ke, to ja pe klo 12-14 salissa B221
 * [Rubyn harjoitteluun tarkoitetun materiaalin/kurssin ensimmäinen osa](https://github.com/HY-TKTL/ruby-materiaali/blob/master/Perusteet.md)
   * ennen kurssin alkua voit halutessasi harjoitella Rubyn alkeita linkin takana olevan Ruby-materiaalin avulla. Huomaa, että kurssi on vasta betatestausvaiheessa 
 * kurssin irc-kanava #wadror
