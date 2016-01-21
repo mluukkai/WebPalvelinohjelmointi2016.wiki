@@ -18,7 +18,7 @@ Voit halutessasi käyttää myös [RVM:ää](https://rvm.io/rvm/install)  eli rb
 
 ## Rails Windowsille
 
-Ruby on Railsin asentaminen Windowsiin onnistuu (ehkä) sivun [http://railsinstaller.org/en](http://railsinstaller.org/en) ohjeilla, saatat tosin joutua tekemään sivulla [https://gist.github.com/luislavena/f064211759ee0f806c88](https://gist.github.com/luislavena/f064211759ee0f806c88) kerrotut toimenpiteet (step1, ..., step4)
+Ruby on Railsin asentaminen Windowsiin onnistuu (ehkä) sivun [http://railsinstaller.org/en](http://railsinstaller.org/en) ohjeilla (valitse versio 2.1), saatat tosin joutua tekemään sivulla [https://gist.github.com/luislavena/f064211759ee0f806c88](https://gist.github.com/luislavena/f064211759ee0f806c88) kerrotut toimenpiteet (step1, ..., step4)
 
 Kurssilla ei tarjota mitään tukea tai apua Windows-asennuksen tekemiseen. Jos asennus em. ohjeilla ei onnistu, Windows-käyttäjille on tarjolla [Virtual Box -image](https://github.com/mluukkai/WebPalvelinohjelmointi2016/wiki/railsin-asennus#virtualbox), johon on esiasennettu Linux sekä Rails-kehitysympäristö. 
 
