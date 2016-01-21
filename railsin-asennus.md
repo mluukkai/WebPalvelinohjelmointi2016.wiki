@@ -16,7 +16,7 @@ Voit halutessasi käyttää myös [RVM:ää](https://rvm.io/rvm/install)  eli rb
 
 **Huom:** seuraavassa on ohjeet ainoastaan Linuxille ja OSX:lle. 
 
-Ruby on Rails -sovelluskehityksen työkaluja ei ole kovin helppo asentaa Windows-ympäristöön. Kurssilla ei tarjota mitään tukea tai apua Windows-asennuksen tekemiseen. Windows-käyttäjille on tarjolla [Virtual Box -image](https://github.com/mluukkai/WebPalvelinohjelmointi2016/wiki/railsin-asennus#virtualbox), johon on esiasennettu Linux sekä Rails-kehitysympäristö. 
+Ruby on Railsin asentaminen Windowsiin onnistuu ehkä sivun [http://railsinstaller.org/en](http://railsinstaller.org/en) ohjeilla. Kurssilla ei tarjota mitään tukea tai apua Windows-asennuksen tekemiseen. Jos asennus em. ohjeilla ei onnistu, Windows-käyttäjille on tarjolla [Virtual Box -image](https://github.com/mluukkai/WebPalvelinohjelmointi2016/wiki/railsin-asennus#virtualbox), johon on esiasennettu Linux sekä Rails-kehitysympäristö. 
 
 Jos haluat välttämättä käyttää Windowsia ja et suostu virtuaaliympäristön käyttöön, tapahtuu kurssille osallistuminen omalla vastuulla.
 
@@ -112,7 +112,6 @@ Virtual Box https://www.virtualbox.org/ on mm. Windowsilla toimiva ilmainen [vir
 
 Jos haluat virtuaalikoneen käyttöösi, asenna ensin [VirtualBox](https://www.virtualbox.org/wiki/Downloads), lataa [virtuaalikoneimagen](http://www.cs.helsinki.fi/u/mluukkai/wadror/wadror-linux.zip) sisältävä zip-paketti ja pura se. Virtuaalikoneeseen on asennettu valmiiksi Ruby 2.3 ja Rails 4.2.4. Jos koneesi on käyttöjärjestelmä on [32-bittinen](http://windows.microsoft.com/fi-fi/windows7/find-out-32-or-64-bit), lataa 
 [32-bittinen versio](http://www.cs.helsinki.fi/u/mluukkai/wadror/wadror-linux-32bit.zip) virtuaalikoneesta.
-
 
 Hae koneellesi myös [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
 
