@@ -2,7 +2,7 @@
 
 * materiaali ja tehtävät [1](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko1.md) [2](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko2.md)
   * ensimmäisen viikon [tehtävien](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko1.md) deadline su 24.1. klo 23:59
-* ohjausta tehtävien tekoon ke, to ja pe klo 12-14 salissa B221
+* ohjausta tehtävien tekoon ke, to ja pe klo 12-14 salissa C221
 * [Rubyn harjoitteluun tarkoitetun materiaalin/kurssin ensimmäinen osa](https://github.com/HY-TKTL/ruby-materiaali/blob/master/Perusteet.md)
   * ennen kurssin alkua voit halutessasi harjoitella Rubyn alkeita linkin takana olevan Ruby-materiaalin avulla. Huomaa, että kurssi on vasta betatestausvaiheessa 
 * [tehtäväkirjanpito](http://wadrorstats2016.herokuapp.com)
