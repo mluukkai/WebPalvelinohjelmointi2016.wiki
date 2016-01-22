@@ -1,6 +1,6 @@
 ## Ajankohtaista
 
-* materiaali [1](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko1.md)
+* materiaali [1](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko1.md) [2](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko2.md)
   * ensimmäisen viikon [tehtävien](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko1.md) deadline su 24.1. klo 23:59
 * ohjausta tehtävien tekoon ke, to ja pe klo 12-14 salissa B221
 * [Rubyn harjoitteluun tarkoitetun materiaalin/kurssin ensimmäinen osa](https://github.com/HY-TKTL/ruby-materiaali/blob/master/Perusteet.md)
@@ -49,12 +49,13 @@ Pajaohjaus pidetään luokassa B221
 
 Ajat:
 * Keskiviikko 12-14 (Chang / Coolness)
-* Torstai 12-14 (Luke / mluukkai)
+* Torstai 12-14 (mluukkai)
 * Perjantai 12-14 (Chang / Coolness)
 
 ## Materiaali ja laskarit
 
 * [viikko 1](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko1.md) tehtävien deadline su 24.1. klo 23.59
+* [viikko 2](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko2.md) tehtävien deadline su 1.2. klo 23.59
 
 ## Linkkejä
 
