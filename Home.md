@@ -44,7 +44,7 @@ Luento maanantaisin klo 16-18 salissa CK112.
 
 ### Paja
 
-Pajaohjaus pidetään luokassa B221
+Pajaohjaus pidetään luokassa C221
 
 Ajat:
 * Keskiviikko 12-14 (Chang / Coolness)
