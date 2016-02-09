@@ -58,6 +58,7 @@ Ajat:
 * [viikko 2](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko2.md) tehtävien deadline su 31.1. klo 23.59
 * [viikko 3](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko3.md) tehtävien deadline su 7.2. klo 23.59
 * [viikko 4](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko4.md) tehtävien deadline su 14.2. klo 23.59
+* [viikko 5](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko5.md) tehtävien deadline su 21.2. klo 23.59
 
 ## Linkkejä
 
