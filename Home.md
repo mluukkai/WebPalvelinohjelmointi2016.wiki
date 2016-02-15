@@ -1,7 +1,7 @@
 ## Ajankohtaista
 
 * materiaali ja tehtävät [1](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko1.md) [2](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko2.md)  [3](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko3.md)  [4](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko4.md)  [5](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko5.md)
-  * neljännen viikon [tehtävien](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko4.md) deadline su 14.2. klo 23:59
+  * viidennen viikon [tehtävien](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko5.md) deadline su 21.2. klo 23:59
 * ohjausta tehtävien tekoon ke, to ja pe klo 12-14 salissa C221
 * [tehtäväkirjanpito](http://wadrorstats2016.herokuapp.com)
 * kurssin irc-kanava #wadror
