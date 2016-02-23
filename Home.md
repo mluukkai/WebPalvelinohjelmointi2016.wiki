@@ -1,9 +1,8 @@
 ## Ajankohtaista
 
 * materiaali ja tehtävät [1](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko1.md) [2](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko2.md)  [3](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko3.md)  [4](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko4.md)  [5](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko5.md)  [6](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko6.md)
-  * viidennen viikon [tehtävien](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko5.md) deadline Beemapping.com:in ongelmien takia poikkeuksellisesti *maanantaina 22.2. klo 23:59*
   * kuudennen viikon [tehtävien](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko6.md) deadline sunnuntaina 28.2. klo 23:59
-* ohjausta tehtävien tekoon ke, to ja pe klo 12-14 salissa C221
+* ohjausta tehtävien tekoon ke, to ja pe klo 12-14 sekä ke klo 17-19 salissa C221
 * [tehtäväkirjanpito](http://wadrorstats2016.herokuapp.com)
 * kurssin irc-kanava #wadror
   * **Huom**: kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
