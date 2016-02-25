@@ -1,6 +1,6 @@
 ## Ajankohtaista
 
-* materiaali ja tehtävät [1](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko1.md) [2](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko2.md)  [3](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko3.md)  [4](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko4.md)  [5](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko5.md)  [6](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko6.md)
+* materiaali ja tehtävät [1](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko1.md) [2](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko2.md)  [3](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko3.md)  [4](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko4.md)  [5](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko5.md)  [6](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko6.md)  [7](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko7.md)
   * kuudennen viikon [tehtävien](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko6.md) deadline sunnuntaina 28.2. klo 23:59
 * ohjausta tehtävien tekoon ke, to ja pe klo 12-14 sekä ke klo 17-19 salissa C221
 * [tehtäväkirjanpito](http://wadrorstats2016.herokuapp.com)
@@ -60,7 +60,7 @@ Ajat:
 * [viikko 4](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko4.md) tehtävien deadline su 14.2. klo 23.59
 * [viikko 5](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko5.md) tehtävien deadline su 21.2. klo 23.59
 * [viikko 6](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko6.md) tehtävien deadline su 28.2. klo 23.59
-
+* [viikko 7](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko7.md) tehtävien deadline ma 7.3. klo 23.59
 ## Linkkejä
 
 [Railsin asentaminen](https://github.com/mluukkai/WebPalvelinohjelmointi2016/wiki/railsin-asennus)
