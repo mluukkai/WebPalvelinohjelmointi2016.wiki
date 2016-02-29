@@ -4,6 +4,7 @@
   * seitsemännen viikon [tehtävien](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko7.md) deadline maanantaina 7.3. klo 23:59
 * Kurssikoe tiistaina 8.3. klo 9.00 A111
   * viimevuotinen koe näytti [tältä](https://github.com/mluukkai/WebPalvelinohjelmointi2015/wiki/koe)
+  * kokeessa ei ole tarvetta kirjoittaa suuria määriä koodia, kysymykset liittyvät lähinnä valmiin koodin toiminnan selittämiseen
 * Changin pitämä kertausluento pe 4.3. klo 14 salissa B222
 * ohjausta tehtävien tekoon ke, to ja pe klo 12-14 sekä ke klo 16-18 salissa C221
 * [tehtäväkirjanpito](http://wadrorstats2016.herokuapp.com)
