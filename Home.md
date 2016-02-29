@@ -3,6 +3,7 @@
 * materiaali ja tehtävät [1](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko1.md) [2](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko2.md)  [3](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko3.md)  [4](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko4.md)  [5](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko5.md)  [6](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko6.md)  [7](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko7.md)
   * seitsemännen viikon [tehtävien](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko7.md) deadline maanantaina 7.3. klo 23:59
 * Kurssikoe tiistaina 8.3. klo 9.00 A111
+  * viimevuotinen koe näytti [tältä](https://github.com/mluukkai/WebPalvelinohjelmointi2015/wiki/koe)
 * Changin pitämä kertausluento pe 4.3. klo 14 salissa B222
 * ohjausta tehtävien tekoon ke, to ja pe klo 12-14 sekä ke klo 16-18 salissa C221
 * [tehtäväkirjanpito](http://wadrorstats2016.herokuapp.com)
