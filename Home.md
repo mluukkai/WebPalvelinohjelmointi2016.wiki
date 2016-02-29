@@ -1,10 +1,10 @@
 ## Ajankohtaista
 
 * materiaali ja tehtävät [1](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko1.md) [2](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko2.md)  [3](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko3.md)  [4](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko4.md)  [5](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko5.md)  [6](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko6.md)  [7](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko7.md)
-  * kuudennen viikon [tehtävien](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko6.md) deadline sunnuntaina 28.2. klo 23:59
-* Kurssikoe ti 8.3. klo 9.00 A111
+  * seitsemännen viikon [tehtävien](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko7.md) deadline maanantaina 7.3. klo 23:59
+* Kurssikoe tiistaina 8.3. klo 9.00 A111
 * Changin pitämä kertausluento pe 4.3. klo 14 myöhemmin ilmoitettavassa paikassa
-* ohjausta tehtävien tekoon ke, to ja pe klo 12-14 sekä ke klo 17-19 salissa C221
+* ohjausta tehtävien tekoon ke, to ja pe klo 12-14 sekä ke klo 16-18 salissa C221
 * [tehtäväkirjanpito](http://wadrorstats2016.herokuapp.com)
 * kurssin irc-kanava #wadror
   * **Huom**: kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
