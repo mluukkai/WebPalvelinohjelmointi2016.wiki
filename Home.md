@@ -66,6 +66,7 @@ Ajat:
 * [viikko 5](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko5.md) tehtävien deadline su 21.2. klo 23.59
 * [viikko 6](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko6.md) tehtävien deadline su 28.2. klo 23.59
 * [viikko 7](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko7.md) tehtävien deadline ma 7.3. klo 23.59
+
 ## Linkkejä
 
 [Railsin asentaminen](https://github.com/mluukkai/WebPalvelinohjelmointi2016/wiki/railsin-asennus)
