@@ -1,13 +1,8 @@
 ## Ajankohtaista
 
+* Kurssikoe pidettiin tiistaina 8.3. klo 9.00 A111
+  * mallivastaukset ja arvosteluperusteet ilmestyvät [tänne](https://github.com/mluukkai/WebPalvelinohjelmointi2016/wiki/mallivastaus-ja-arvosteluperusteet)
 * materiaali ja tehtävät [1](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko1.md) [2](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko2.md)  [3](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko3.md)  [4](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko4.md)  [5](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko5.md)  [6](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko6.md)  [7](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko7.md)
-  * seitsemännen viikon [tehtävien](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko7.md) deadline maanantaina 7.3. klo 23:59
-* Kurssikoe tiistaina 8.3. klo 9.00 A111
-  * Changin lista mitä saattaa tulla (kukaan ei takaa mitään) [täällä](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/koe.txt)
-  * viimevuotinen koe näytti [tältä](https://github.com/mluukkai/WebPalvelinohjelmointi2015/wiki/koe), kokeen [mallivastaukset ja arvosteluperusteet](https://github.com/mluukkai/WebPalvelinohjelmointi2015/wiki/Mallivastaus-ja-arvosteluperusteet)
-  * kokeessa ei ole tarvetta kirjoittaa suuria määriä koodia, kysymykset liittyvät lähinnä valmiin koodin toiminnan selittämiseen
-* Changin pitämä kertausluento pe 4.3. klo 14 salissa B222
-* ohjausta tehtävien tekoon ke, to ja pe klo 12-14 sekä ke klo 16-18 salissa C221
 * [tehtäväkirjanpito](http://wadrorstats2016.herokuapp.com)
 * kurssin irc-kanava #wadror
   * **Huom**: kaikki epäasialliset, halventavat ja jotain ihmisryhmää syrjivät kommentit kanavalla ovat kiellettyjä ja tälläisten kommenttien esittäjät poistetaan kanavalta
