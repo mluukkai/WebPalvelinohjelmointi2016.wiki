@@ -1,7 +1,7 @@
 Erillistä kokeen palautustilaisuutta ei järjestetä. Oman kokeen arvostelusta voi kysyä suoraan kunkin tehtävän korjaajalta joko emailitse tai irkissä:
 
-* tehtävät 1 ja 2 mluukkai, mluukkai@cs.helsinki.fi
-* tehtävät 3 ja 4 Coolness, leo.leppanen@cs.helsinki.fi
+* tehtävät 1, 2 ja 5 mluukkai, mluukkai@cs.helsinki.fi
+* tehtävät 3 ja 4 Coolness, chra@cs.helsinki.fi
 
 ## tehtävä 1
 
