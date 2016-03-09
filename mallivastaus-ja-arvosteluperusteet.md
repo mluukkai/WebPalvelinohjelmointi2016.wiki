@@ -58,3 +58,15 @@ pisteytys:
 ## tehtävä 4
 
 ## tehtävä 5
+
+* Mitä tapahtuu kun selaimesta mennään osoitteeseen _http://localhost:3000_
+
+* Selitä miten sovelluksen toiminta muuttuu, kun sovelluksen _jokaiseen_ näkymään lisätään seuraava:
+
+```ruby
+ <%= session[:last] %>
+```
+
+* Mitä tapahtuu kun suoritetaan komento <code>rspec spec<code/>
+
+jokaisesta kohdasta yksi piste
