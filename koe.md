@@ -22,7 +22,7 @@ Selitä tarkasti mitä tapahtuu kun pyyntö saavuttaa sovelluksen (voit olettaa 
 
 Käyttäjä on navigoinut uuden laitoksen luomissivulle:
 
-![kuva](https://github.com/mluukkai/wadror2014-stage/raw/master/koe16-1.png)
+![kuva](https://raw.githubusercontent.com/mluukkai/WebPalvelinohjelmointi2016/master/images/koe16-1.png)
 
 Kerro mitä kaikkea sovelluksessa tapahtuu lomakkeen (views/departments/new.html.erb) lähettämisen seurauksena.
 
@@ -34,7 +34,7 @@ Kerro myös tarkasti mitä tapahtuu, jos maan luominen epäonnistuu, ja mikä vo
 
 Kaikkien laitosten sivun _http://localhost:3000/departments näyttää seuraavalta:
 
-![kuva](https://github.com/mluukkai/wadror2014-stage/raw/master/koe16-2.png)
+![kuva](https://raw.githubusercontent.com/mluukkai/WebPalvelinohjelmointi2016/master/images/koe16-2.png)
 
 Sivun toteutus ei ole tällä hetkellä suorituskyvyltään erityisen hyvä. Jos laitoksia olisi satoja ja opiskelijoita kymmeniä tuhansia, olisi sivu todennäköisesti erittäin hidas.
 
