@@ -22,7 +22,36 @@ Sovelluksen toiminta osoitteeseen http://localhost:3000/departments/1 HTTP GET -
 
 Täydet pisteet jos suunilleen jokainen vaihe oli mainittu tai kävi vastauksesta ilmi. Noin -0.5p jokaisen oleellisen vaiheen maininnan puutteesta.
 
+
 ## tehtävä 2
+
+1. selain tekee HTTP POST -pyynnön osoitteeseen /departments. Pyynnön mukana välittyy tieto luodun laitoksen nimestä
+2. routes.rb:n määrittelyn <code>post '/departments', to:'departments#create'</code> perusteella kutsutaan <code>DepartmentsController</code>:in metodia <code>create</code>
+3. kontrolleri pääsee käsiksi lomakkeen lähettämiin tietoihin <code>params</code>-muuttujan avulla, käyttäen require- ja permit-metodeja, käytännössä tieto on hash muotoa <code>{ :name => "Philosophy" }</code>
+4. kontrolleri luo uuden Department-olion lomakkeen tiedoilla ja tallettaa sen muuttujaan @department
+5. kontrolleri pyytää olioa tallentumaan kutsumalla sen metodia save
+6. tallennuksen yhteydessä suoritetaan modelin määrittelemät validoinnit, eli tarkistetaan onko maan nimi uniikki _ja_ pituudeltaan vähintään 3 merkkiä
+
+jos talletus onnistuu eli olio on validi:
+
+1. save palauttaa toden arvon
+2. uudelleenohjataan käyttäjän selain kaikkien laitosten sivulle, käytännössä tämä tarkoittaa että HTTP-kutsuun vastataan statuskoodilla 302 ja tiedolla siitä, mihin urliin selaimen tulee tehdä HTTP GET 
+3. selain siis tekee GET-pyynnön kaikkien laitosten sivulle. Sivulla näytetään myös kontrollerin määrittelemä 'flash'-viesti
+
+jos talletus ei onnistu eli olio on epävalidi:
+
+1. save palauttaa epätoden arvon
+2. laitoksen luontiin tarkoitettu lomake 'new' _renderöidään_ uudelleen
+3. validoinnin yhteydessä olioon on liitetty muuttuja <code>error</code>, jonka perusteella lomakkeelle renderöityvät validoinnin virheviestit
+4. virheviesteillä varustettu lomake _palautetaan_ pyynnön tehneelle selaimelle
+
+pisteytys:
+
+* POST ja reititys oikealle metodille 0.5p
+* formin tietojen aksessointi ja olion luominen 0.5p
+* validointi (millä perusteella ja milloin) 1p
+* redirect jos validi 0.5p 
+* renderöinti virheilmoituksilla 0l.5p
 
 ## tehtävä 3
 
