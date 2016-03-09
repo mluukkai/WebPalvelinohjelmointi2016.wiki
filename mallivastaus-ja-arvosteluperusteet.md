@@ -61,12 +61,30 @@ pisteytys:
 
 * Mitä tapahtuu kun selaimesta mennään osoitteeseen _http://localhost:3000_
 
+Tiedostossa _routes.rb_ olevan määrittelyn
+
+```ruby
+root 'students#index'
+```
+
+takia suoritetaan opiskelijakontrollerin metodi <code>index</code> eli näytetään kaikkien opiskelijoiden lista
+
 * Selitä miten sovelluksen toiminta muuttuu, kun sovelluksen _jokaiseen_ näkymään lisätään seuraava:
 
 ```ruby
  <%= session[:last] %>
 ```
 
+Mentäessä yksittäisen laitoksen sivulle, eli osoitteeseen, joka on muotoa _departments/42_ tallettaa kontrollerimetodi  haetun laitoksen id:n (esimerkissä 42) muuttujaan <code>session</code>, jolloin se on olemassa sessio-muuttujassa samalta selaimelta tehtävissä myöhemmissä pyynnöissä. Sessiomuuttuja on abstraktio selaimen cookiesta, eli käytännössä sessiossa oleva data on talletettuna käyttäjän selaimen cookieen.
+
+Eli jokaiselle (poislukien uuden yksittäisen laitoksen) sivulle mentäessä renderöityy 42. Kun käyttäjä menee jonkin toisen yksittäisen laitoksen sivulle, vaihtuu sessioon talletettu, ja kaikilla sivuilla näytetty id.
+
 * Mitä tapahtuu kun suoritetaan komento <code>rspec spec<code/>
 
-jokaisesta kohdasta yksi piste
+Suoritetaan 2 testiä eli _speciä_ sisältävä testikoodi. Ennen molempia testejä suoritetaan <code>before :each</code>-lohkon koodi, joka luo tietokantaan yhden laitoksen, jolla on yksi opiskelija.
+
+Ensimmäisessä testissä mennään kaikkien laitosten sivulle ja etsitään sieltä alustuslohkossa luodun laitoksen tietoja. Testi menee läpi.
+
+Toisessa testissä mennään laitosten luomissivulle ja luodaan uusi laitos. Tämän jälkeen tarkistetaan, että sovelluksen tietokannassa on yksi laitos. Testi ei mene läpi, sillä alustuslohko on myös luonut tietokantaan laitoksen. 
+
+Arvostelu: jokaisesta kohdasta yksi piste.
