@@ -56,7 +56,30 @@ pisteytys:
 
 ## tehtävä 3
 
+Pisteitä sai seuraavasti:
+* Ongelmia: n+1 koska lazy load, inject vs tietokantataso 0,5p each
+* Ratkaisuja: cache, includes (eager load), tietokantatason total_credits, uusi column total_credits, paging 0,5p each
+* koodiesimerkki / konkreettinen selitys ainakin yhdestä tekniikasta 1p
+* mainittu cachen ongelmat jos kertoi cachesta
+
+Jos kirjoitti jotain, mikä ei ole totta, lähti pisteitä
+
 ## tehtävä 4
+Pisteitä sai seuraavasti:
+
+* 1p: luotu esim scaffoldilla kerho niin että näkyy attribuutit, esim
+ - rails g scaffold Club name:string year:integer
+ - TAI näytetty migraatio joka luo sen, jossa on create table 
+ - TAI selitetty selkeästi millaiset attribuutit kerholla on, ja kerrottu että sen voi luoda esim scaffoldilla tai migraatiolla
+
+* tajuttu, että pitää tehdä liitostaulu 0,5p
+* liitostaulussa foreign keyt student_id ja club_id 0,5p
+ - kelpaa jos teki scaffoldilla tai migraatiolla, tai kertoi selkeästi että idt tarvitaan
+
+* has_many välitauluolio ja välitauluissa belongs_to oikein 1p
+
+
+Jos kirjoitti jotain, mikä ei ole totta, lähti pisteitä
 
 ## tehtävä 5
 
