@@ -47,11 +47,12 @@ jos talletus ei onnistu eli olio on epävalidi:
 
 pisteytys:
 
-* POST ja reititys oikealle metodille 0.5p
+* POST ja reititys oikealle metodille 1p
 * formin tietojen aksessointi ja olion luominen 0.5p
 * validointi (millä perusteella ja milloin) 1p
-* redirect jos validi 0.5p 
-* renderöinti virheilmoituksilla 0l.5p
+* redirect jos validi 1p 
+  * piste edellytti että selitetään mitä redirectaus tarkoittaa
+* renderöinti virheilmoituksilla 0.5p
 
 ## tehtävä 3
 
@@ -75,7 +76,7 @@ takia suoritetaan opiskelijakontrollerin metodi <code>index</code> eli näytetä
  <%= session[:last] %>
 ```
 
-Mentäessä yksittäisen laitoksen sivulle, eli osoitteeseen, joka on muotoa _departments/42_ tallettaa kontrollerimetodi  haetun laitoksen id:n (esimerkissä 42) muuttujaan <code>session</code>, jolloin se on olemassa sessio-muuttujassa samalta selaimelta tehtävissä myöhemmissä pyynnöissä. Sessiomuuttuja on abstraktio selaimen cookiesta, eli käytännössä sessiossa oleva data on talletettuna käyttäjän selaimen cookieen.
+Mentäessä yksittäisen laitoksen sivulle, eli osoitteeseen, joka on muotoa _departments/42_ tallentaa kontrollerimetodi  haetun laitoksen id:n (esimerkissä 42) muuttujaan <code>session</code>, jolloin se on olemassa sessio-muuttujassa samalta selaimelta tehtävissä myöhemmissä pyynnöissä. Sessiomuuttuja on abstraktio selaimen cookiesta, eli käytännössä sessiossa oleva data on talletettuna käyttäjän selaimen cookieen.
 
 Eli jokaiselle (poislukien uuden yksittäisen laitoksen) sivulle mentäessä renderöityy 42. Kun käyttäjä menee jonkin toisen yksittäisen laitoksen sivulle, vaihtuu sessioon talletettu, ja kaikilla sivuilla näytetty id.
 
