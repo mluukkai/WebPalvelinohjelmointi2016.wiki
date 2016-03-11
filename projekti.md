@@ -10,7 +10,7 @@ Demot pidetään kurssin lopussa, myöhemmin ilmoitettavana ajankohtana
 
 ### ilmoittautuminen
 
-Rekisteröi projektisi osoitteeseen [http://wadrorstats2015.herokuapp.com/projects/new](http://wadrorstats2015.herokuapp.com/projects/new) viimeistään su 20.3.
+Rekisteröi projektisi osoitteeseen [http://wadrorstats2016.herokuapp.com/projects/new](http://wadrorstats2016.herokuapp.com/projects/new) viimeistään su 20.3.
 
 Github-repositoriosi README.md-tiedostossa tulee olla linkki projektin heroku-instanssiin (sekä Travisiin, CodeClimateen etc... jos ne ovat käytössä) sekä dokumentaatioon (ks. ensimmäisen pallolistan alin bulletti)
 
