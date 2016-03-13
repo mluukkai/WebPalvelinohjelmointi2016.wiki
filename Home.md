@@ -1,7 +1,9 @@
 ## Ajankohtaista
 
-* [koe](https://github.com/mluukkai/WebPalvelinohjelmointi2016/wiki/koe) on tarkastettu, [pisteet](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/koe.pdf)
-  * mallivastaukset ja arvosteluperusteet ilmestyvät [tänne](https://github.com/mluukkai/WebPalvelinohjelmointi2016/wiki/mallivastaus-ja-arvosteluperusteet)
+* kurssin [tulokset](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/tulos.pdf)
+  * tulokset siirtyvät oodiin 14.3. alkavan viikon aikana
+* [koe](https://github.com/mluukkai/WebPalvelinohjelmointi2016/wiki/koe) on tarkastettu
+  * [mallivastaukset ja arvosteluperusteet](https://github.com/mluukkai/WebPalvelinohjelmointi2016/wiki/mallivastaus-ja-arvosteluperusteet)
 * materiaali ja tehtävät [1](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko1.md) [2](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko2.md)  [3](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko3.md)  [4](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko4.md)  [5](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko5.md)  [6](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko6.md)  [7](https://github.com/mluukkai/WebPalvelinohjelmointi2016/blob/master/web/viikko7.md)
 * [tehtäväkirjanpito](http://wadrorstats2016.herokuapp.com)
 * kurssin irc-kanava #wadror
