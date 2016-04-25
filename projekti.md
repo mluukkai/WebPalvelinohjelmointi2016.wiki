@@ -1,8 +1,8 @@
-Kurssiin liittyy 1-5 opintopisteen laajuinen itsenäisesti (myös pareittain tehtävä työ on mahdollinen) tehtävä harjoitustyö, jonka voi suorittaa 4 periodin aikana (deadline su 9.5. klo 23.59).
+Kurssiin liittyy 1-5 opintopisteen laajuinen itsenäisesti (myös pareittain tehtävä työ on mahdollinen) tehtävä harjoitustyö, jonka voi suorittaa 4 periodin aikana (deadline su 8.5. klo 23.59).
 
 Harjoitustyöhön saa tarvittaessa ohjausta torstaisin klo 14-17 salissa B221.
 
-Periodin lopussa järjestetään demotilaisuus, jossa osallistujat esittelevät tuotoksiaan.
+Keskiviikkona 4.5. klo 15-17 järjestetään demotilaisuus, jossa osallistujat esittelevät tuotoksiaan.
 
 Wadror-kurssin irc-kanava #wadror toimii myös harjoitustyön kanavana.
 
