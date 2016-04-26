@@ -2,13 +2,13 @@ Kurssiin liittyy 1-5 opintopisteen laajuinen itsenäisesti (myös pareittain teh
 
 Harjoitustyöhön saa tarvittaessa ohjausta torstaisin klo 14-17 salissa B221.
 
-**Keskiviikkona 4.5. klo 15-17 järjestetään demotilaisuus**, jossa osallistujat esittelevät tuotoksiaan.
+**Keskiviikkona 4.5. klo 14-16 järjestetään demotilaisuus**, jossa osallistujat esittelevät tuotoksiaan.
 
 Wadror-kurssin irc-kanava #wadror toimii myös harjoitustyön kanavana.
 
 ### demot
 
-Demot keskiviikkona 4.5. klo 15-17, myöhemmin ilmoitettavassa salissa
+Demot keskiviikkona 4.5. klo 14-16 salissa DK116
 
 ### ilmoittautuminen
 
