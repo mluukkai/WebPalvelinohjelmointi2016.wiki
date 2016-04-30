@@ -1,14 +1,16 @@
-Kurssiin liittyy 1-5 opintopisteen laajuinen itsenäisesti (myös pareittain tehtävä työ on mahdollinen) tehtävä harjoitustyö, jonka voi suorittaa 4 periodin aikana (deadline su 8.5. klo 23.59).
+Kurssiin liittyy 1-5 opintopisteen laajuinen itsenäisesti (myös pareittain tehtävä työ on mahdollinen) tehtävä harjoitustyö, jonka voi suorittaa 4 periodin aikana (deadline suunnintai 15.5. klo 23.59).
 
 Harjoitustyöhön saa tarvittaessa ohjausta torstaisin klo 14-17 salissa B221.
-
-**Keskiviikkona 4.5. klo 14-16 järjestetään demotilaisuus**, jossa osallistujat esittelevät tuotoksiaan.
 
 Wadror-kurssin irc-kanava #wadror toimii myös harjoitustyön kanavana.
 
 ### demot
 
-Demot keskiviikkona 4.5. klo 14-16 salissa DK116
+Ennakkotiedoista poiketen kurssilla ei järjetetä demotilaisuutta
+
+### työn vamistuminen ja arvostelu
+
+Kun työsi on valmis arvosteltavaksi, lähetä email osoitteeseen mluukkai@cs.helsinki.fi. Työn tulee valmistua sunnuntaihin 15.5. klo 23.59 mennessä
 
 ### ilmoittautuminen
 
